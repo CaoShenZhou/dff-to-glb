@@ -1,0 +1,11 @@
+.DS_Store
+.openai/
+node_modules/
+.env
+.env.*
+*.zip
+*.log
+*.dff
+*.txd
+*.glb
+*.7z
